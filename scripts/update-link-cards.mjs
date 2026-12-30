@@ -1,21 +1,20 @@
-// 記事のリンクカードのうち、まだ保存していないURLの情報を取得してlink-cards.jsonに書く
+// 記事にあるリンクカードとXの投稿のうち、まだ保存していないものの情報を取得して保存する
 import { glob, readFile, writeFile } from "node:fs/promises";
 import { createMarkdownProcessor } from "@astrojs/markdown-remark";
 import ogs from "open-graph-scraper";
 import { getCardUrl } from "../src/utils/remark-link-card.mjs";
-import remarkTweetEmbed from "../src/utils/remark-tweet-embed.mjs";
+import { getTweetId } from "../src/utils/remark-tweet-embed.mjs";
 import remarkYouTubeEmbed from "../src/utils/remark-youtube-embed.mjs";
 
-const CARDS_PATH = "src/utils/link-cards.json";
-
-const saved = JSON.parse(await readFile(CARDS_PATH, "utf8"));
-const urls = await collectCardUrls();
-const cards = await Promise.all(
-  urls.map(async (url) => [url, saved[url] ?? (await fetchCard(url))]),
+const urls = await collectUrls();
+await update(
+  "src/utils/link-cards.json",
+  urls.filter((url) => !getTweetId(url)),
+  fetchCard,
 );
-await writeFile(CARDS_PATH, `${JSON.stringify(Object.fromEntries(cards), null, 2)}\n`);
+await update("src/utils/tweets.json", new Set(urls.map(getTweetId).filter(Boolean)), fetchTweet);
 
-async function collectCardUrls() {
+async function collectUrls() {
   const urls = new Set();
   const collect = () => (tree) => {
     for (const node of tree.children) {
@@ -24,12 +23,20 @@ async function collectCardUrls() {
     }
   };
   const processor = await createMarkdownProcessor({
-    remarkPlugins: [remarkTweetEmbed, remarkYouTubeEmbed, collect],
+    remarkPlugins: [remarkYouTubeEmbed, collect],
   });
   for await (const file of glob("src/content/posts{,_en}/*.md")) {
     await processor.render(await readFile(file, "utf8"));
   }
   return [...urls].sort();
+}
+
+async function update(path, keys, fetchEntry) {
+  const saved = JSON.parse(await readFile(path, "utf8"));
+  const entries = await Promise.all(
+    [...keys].map(async (key) => [key, saved[key] ?? (await fetchEntry(key))]),
+  );
+  await writeFile(path, `${JSON.stringify(Object.fromEntries(entries), null, 2)}\n`);
 }
 
 async function fetchCard(url) {
@@ -60,4 +67,18 @@ async function fetchGoogleFaviconUrl(hostname) {
   const url = `https://www.google.com/s2/favicons?domain=${hostname}`;
   const res = await fetch(url, { method: "HEAD" });
   return res.ok ? url : "";
+}
+
+async function fetchTweet(id) {
+  const token = ((Number(id) / 1e15) * Math.PI).toString(6 ** 2).replace(/(0+|\.)/g, "");
+  const url = `https://cdn.syndication.twimg.com/tweet-result?id=${id}&lang=en&token=${token}`;
+  const res = await fetch(url, {
+    headers: {
+      "User-Agent":
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36",
+    },
+  });
+  if (!res.ok) throw new Error(`Xの投稿 ${id} を取得できません: HTTP ${res.status}`);
+  console.log(`取得: Xの投稿 ${id}`);
+  return res.json();
 }

@@ -7,6 +7,7 @@ import icon from "astro-icon";
 import partytown from "@astrojs/partytown";
 import remarkTweetEmbed from "./src/utils/remark-tweet-embed.mjs";
 import remarkYouTubeEmbed from "./src/utils/remark-youtube-embed.mjs";
+import amazonProducts from "./src/utils/amazon-products.json" with { type: "json" };
 import { fileURLToPath } from "node:url";
 
 
@@ -34,7 +35,12 @@ export default defineConfig({
           {
             cache: false,
             shortenUrl: true,
-            thumbnailPosition: "right"
+            thumbnailPosition: "right",
+            // Amazonはビルド環境によって商品情報を返さないため、保存した内容を使う
+            ogTransformer: (og, url) => ({
+              ...og,
+              ...amazonProducts[url.pathname.match(/^\/dp\/(\w+)/)?.[1]],
+            }),
           },
         ],
         remarkGithubAlerts,

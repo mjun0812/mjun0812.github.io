@@ -37,6 +37,8 @@ export default defineConfig({
             shortenUrl: true,
             thumbnailPosition: "right",
             // Amazonはビルド環境によって商品情報を返さないため、保存した内容を使う
+            // Astroのキャッシュは関数の変更を検知しない。データも渡し、変更時に作り直させる
+            amazonProducts,
             ogTransformer: (og, url) => ({
               ...og,
               ...amazonProducts[url.pathname.match(/^\/dp\/(\w+)/)?.[1]],

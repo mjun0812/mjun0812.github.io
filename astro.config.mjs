@@ -6,6 +6,7 @@ import sitemap from "@astrojs/sitemap";
 import icon from "astro-icon";
 import partytown from "@astrojs/partytown";
 import remarkTweetEmbed from "./src/utils/remark-tweet-embed.mjs";
+import remarkYouTubeEmbed from "./src/utils/remark-youtube-embed.mjs";
 import { fileURLToPath } from "node:url";
 
 
@@ -27,6 +28,7 @@ export default defineConfig({
     processor: unified({
       remarkPlugins: [
         remarkTweetEmbed,
+        remarkYouTubeEmbed,
         [
           remarkLinkCard,
           {

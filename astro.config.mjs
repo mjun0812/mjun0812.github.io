@@ -8,6 +8,7 @@ import remarkTweetEmbed from "./src/utils/remark-tweet-embed.mjs";
 import remarkYouTubeEmbed from "./src/utils/remark-youtube-embed.mjs";
 import remarkLinkCard from "./src/utils/remark-link-card.mjs";
 import linkCards from "./src/utils/link-cards.json" with { type: "json" };
+import tweets from "./src/utils/tweets.json" with { type: "json" };
 import { fileURLToPath } from "node:url";
 
 
@@ -28,9 +29,9 @@ export default defineConfig({
   markdown: {
     processor: unified({
       remarkPlugins: [
-        remarkTweetEmbed,
-        remarkYouTubeEmbed,
         // カードの情報を引数で渡すと、変更時にAstroのキャッシュが破棄される
+        [remarkTweetEmbed, { tweets }],
+        remarkYouTubeEmbed,
         [remarkLinkCard, { cards: linkCards }],
         remarkGithubAlerts,
       ],

@@ -1,5 +1,7 @@
 ---
+import { getCollection } from "astro:content";
 import ThemeToggleButton from "./ThemeToggleButton.astro";
+import { tagSlug } from "../utils/tags";
 
 const { siteTitle, lang = "ja" } = Astro.props;
 
@@ -26,9 +28,35 @@ const homeUrl = lang === "en" ? "/en/" : "/";
 
 // 言語切り替え用のURL
 const currentPath = Astro.url.pathname;
-const toggleLangUrl = lang === "en" 
-  ? currentPath.replace(/^\/en/, "") || "/"
-  : `/en${currentPath === "/" ? "" : currentPath}`;
+const toggleLangUrl = await getToggleLangUrl();
+
+async function getToggleLangUrl() {
+  if (lang === "en") return currentPath.replace(/^\/en/, "") || "/";
+  if (!(await hasEnglishPage())) return "/en/";
+  return `/en${currentPath === "/" ? "" : currentPath}`;
+}
+
+// 記事・カテゴリー・タグのページは、対応する英語版の記事があるときだけ生成される
+async function hasEnglishPage() {
+  const [section, slug] = currentPath.split("/").filter(Boolean);
+  if (!slug) return true;
+
+  const posts = await getCollection("posts_en");
+  if (section === "posts") return posts.some((post) => post.id === slug);
+  if (section === "categories") {
+    return posts.some((post) => kebabCase(post.data.category) === slug);
+  }
+  return posts.some((post) =>
+    post.data.tags.some((tag) => tagSlug(tag) === slug)
+  );
+}
+
+function kebabCase(str: string) {
+  return str
+    .toLowerCase()
+    .replace(/(\s|_)+/g, "-")
+    .replace(/([a-z])([A-Z])/g, "$1-$2");
+}
 
 const langToggleText = lang === "en" ? "日本語" : "English";
 ---

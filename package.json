@@ -8,7 +8,8 @@
     "start": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "link-cards": "node scripts/update-link-cards.mjs"
   },
   "dependencies": {
     "@astrojs/markdown-remark": "7.3.10",
@@ -18,13 +19,13 @@
     "astro": "^7.4.14",
     "astro-icon": "^1.2.0",
     "remark-github-alerts": "^0.1.1",
-    "remark-link-card-plus": "^0.9.1",
     "sharp": "^0.35.6"
   },
   "devDependencies": {
     "@iconify-json/fa6-brands": "^1.2.6",
     "@iconify-json/mdi": "^1.2.3",
     "@iconify-json/simple-icons": "^1.2.105",
+    "open-graph-scraper": "^6.14.2",
     "sass": "^1.108.2"
   }
 }

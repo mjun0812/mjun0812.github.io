@@ -1,0 +1,662 @@
+{
+  "http://kumaneko-sakura.sblo.jp/article/191040904.html": {
+    "title": "glibc さんの裏金疑惑！？",
+    "description": "OOM Killer 対策として消費メモリを削減する方法を探していたら、驚きの情報を見つけましたので、Ｃ言語で検証してみました。  https://man7.org/linux/man-pages/man3/mallopt.3.html で説明されているように、 glibc には dynamic mmap threshold と…",
+    "faviconUrl": "https://www.google.com/s2/favicons?domain=kumaneko-sakura.sblo.jp",
+    "imageUrl": "http://blog.sakura.ne.jp/img/ogp_logo.png"
+  },
+  "https://astral.sh/blog/uv-unified-python-packaging": {
+    "title": "uv: Unified Python packaging",
+    "description": "Manage entire Python projects and even Python itself with a single unified tool.",
+    "faviconUrl": "https://astral.sh/static/favicon-32x32.png",
+    "imageUrl": "https://astral.sh/static/OpenGraph/Astral.jpg"
+  },
+  "https://blog.amedama.jp/entry/mlflow-artifact-proxy": {
+    "title": "いつの間にか MLflow Tracking Server が Artifact のプロキシに対応していた - CUBE SUGAR CONTAINER",
+    "description": "以前の MLflow Tracking Server では、アーティファクトを保存する場所については URI としてクライアントに伝えるだけだった。 クライアントは、サーバから教えてもらった URI に自分でつなぎにいく。 この形では、アクセスするためのクレデンシャルがそれぞれのクライアントで必要になるなど、利便性にやや欠ける面があった。 そんな折、どうやら MLflow v1.24 から Tracking Server がアーティファクトをストレージとの間でプロキシする機能が追加されたらしい。 ドキュメントにも、通信のシナリオとして以前は存在しなかった 5 と 6 が追加されている。 www…",
+    "faviconUrl": "https://blog.amedama.jp/icon/favicon",
+    "imageUrl": "https://cdn.image.st-hatena.com/image/scale/010d032e906ae5b9a05b300592531842f9a94c81/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51kU2EFP5UL._SL500_.jpg"
+  },
+  "https://chatgpt.com/ja-JP/pricing/": {
+    "title": "プランと料金 | ChatGPT",
+    "description": "ChatGPT の Plus、Pro、Business、Enterprise のプランと料金を比較できます。月払いと年払いのオプションをご用意しています。",
+    "faviconUrl": "https://www.google.com/s2/favicons?domain=chatgpt.com",
+    "imageUrl": "https://images.ctfassets.net/8su2tbn87fck/6doGpmgaovugLavnNGxvzV/99a1fcb7c2705a1e4127ce595f867f6d/chatgpt_pricing_cover_image.png?w=1600&h=900&fit=fill"
+  },
+  "https://claude.com/pricing": {
+    "title": "Plans & pricing | Claude by Anthropic",
+    "description": "Choose the Claude plan that fits how you solve problems. Free, Pro, Max, Ultra, Team, and Enterprise tiers, plus API pricing for developers.",
+    "faviconUrl": "https://claude.com/icon.png",
+    "imageUrl": "https://assets.claude.com/f66071070c4701ea2c37fc01b3c0f83623cf29d3.jpg?w=2400&h=1260&fit=crop"
+  },
+  "https://containers.dev/": {
+    "title": "Development containers",
+    "description": "Development containers documentation and specification page.\n",
+    "faviconUrl": "https://containers.dev/img/favicon.ico",
+    "imageUrl": "https://devcontainers.github.io/img/social-preview.png"
+  },
+  "https://containers.dev/implementors/json_reference/": {
+    "title": "Dev Container metadata reference",
+    "description": "The devcontainer.json file contains any needed metadata and settings required to configure a development container for a given well-defined tool and runtime ...",
+    "faviconUrl": "https://containers.dev/img/favicon.ico",
+    "imageUrl": "https://devcontainers.github.io/img/social-preview.png"
+  },
+  "https://cyberagentailab.github.io/BestPracticesForPythonCoding/": {
+    "title": "Python Coding Best Practices for Researchers",
+    "description": "研究者のためのPythonコーディングのテクニックを紹介するページです。",
+    "faviconUrl": "",
+    "imageUrl": ""
+  },
+  "https://developer.nvidia.com/blog/accelerating-tensorflow-on-a100-gpus/": {
+    "title": "Accelerating TensorFlow on NVIDIA A100 GPUs | NVIDIA Technical Blog",
+    "description": "The NVIDIA A100, based on the NVIDIA Ampere GPU architecture, offers a suite of exciting new features: third-generation Tensor Cores, Multi-Instance GPU (MIG) and third-generation NVLink.",
+    "faviconUrl": "https://developer-blogs.nvidia.com/wp-content/themes/nvidia/dist/images/favicon_300a1064.ico",
+    "imageUrl": "https://developer-blogs.nvidia.com/wp-content/uploads/2020/07/tf_logo_social.png"
+  },
+  "https://developer.nvidia.com/cuda-downloads": {
+    "title": "CUDA Toolkit 13.3 Update 1 Downloads",
+    "description": "Get the latest feature updates to NVIDIA's proprietary compute stack.",
+    "faviconUrl": "https://developer.nvidia.com/assets/favicon-81bff16cada05fcff11e5711f7e6212bdc2e0a32ee57cd640a8cf66c87a6cbe6.ico",
+    "imageUrl": "https://developer.download.nvidia.com/images/og-default.jpg"
+  },
+  "https://developer.nvidia.com/cudnn": {
+    "title": "CUDA Deep Neural Network",
+    "description": "cuDNN provides researchers and developers with high-performance GPU acceleration.",
+    "faviconUrl": "https://developer.nvidia.com/assets/favicon-81bff16cada05fcff11e5711f7e6212bdc2e0a32ee57cd640a8cf66c87a6cbe6.ico",
+    "imageUrl": "https://d29g4g2dyqv443.cloudfront.net/sites/default/files/images/nvidia-analytics-2c50-p%402x.jpg"
+  },
+  "https://discuss.pytorch.org/t/extra-10gb-memory-on-gpu-0-in-ddp-tutorial/118113": {
+    "title": "Extra 10GB memory on GPU 0 in DDP tutorial",
+    "description": "When running the basic DDP (distributed data parallel) example from the tutorial here, GPU 0 gets an extra 10 GB of memory on this line:  ddp_model = DDP(model, device_ids=[rank])  What I’ve tried:   Setting the ‘CUDA_VISIBLE_DEVICES’ environment variable so that each subprocess can only see the GPU of its rank. Then I set rank = 0.  os.environ['CUDA_VISIBLE_DEVICES'] = str(rank) rank = 0 setup(rank, world_size) # etc.  This results in the error  File \"/usr/local/lib/python3.8/dist-packages/torc...",
+    "faviconUrl": "https://discuss.pytorch.org/uploads/default/optimized/2X/b/bb2eeaba4e9f7e4a5944a0d83f52c4f2bf1b6a85_2_32x32.png",
+    "imageUrl": "https://discuss.pytorch.org/uploads/default/original/3X/e/0/e090597cc28384c394b21486cfd6cc4f2874e083.png"
+  },
+  "https://docs.anthropic.com/en/docs/claude-code/overview": {
+    "title": "Overview - Claude Code Docs",
+    "description": "Claude Code is an agentic coding tool that reads your codebase, edits files, runs commands, and integrates with your development tools. Available in your terminal, IDE, desktop app, and browser.",
+    "faviconUrl": "https://docs.anthropic.com/docs/mintlify-assets/_mintlify/favicons/claude-code/pLsy-mRpNksna2sx/_generated/favicon/favicon.ico",
+    "imageUrl": "https://claude-code.mintlify.site/docs/_mintlify/api/og/v2?division=Getting+started&title=Overview&description=Claude+Code+is+an+agentic+coding+tool+that+reads+your+codebase%2C+edits+files%2C+runs+commands%2C+and+integrates+with+your+development+tools.+Available+in+your+termin&theme=530a8be943feaed760f06a08&signature=68ebed07800324744be5fc07a6596873fc80f6fcfb2e9902ac70884c1d1d4413"
+  },
+  "https://docs.anthropic.com/ja/docs/claude-code/overview": {
+    "title": "概要 - Claude Code Docs",
+    "description": "Claude Code はエージェント型コーディングツールで、コードベースを読み取り、ファイルを編集し、コマンドを実行し、開発ツールと統合します。ターミナル、IDE、デスクトップアプリ、ブラウザで利用できます。",
+    "faviconUrl": "https://docs.anthropic.com/docs/mintlify-assets/_mintlify/favicons/claude-code/pLsy-mRpNksna2sx/_generated/favicon/favicon.ico",
+    "imageUrl": "https://claude-code.mintlify.site/docs/_mintlify/api/og/v2?division=%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB&title=%E6%A6%82%E8%A6%81&description=Claude+Code+%E3%81%AF%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E5%9E%8B%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%84%E3%83%BC%E3%83%AB%E3%81%A7%E3%80%81%E3%82%B3%E3%83%BC%E3%83%89%E3%83%99%E3%83%BC%E3%82%B9%E3%82%92%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A%E3%80%81%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%92%E7%B7%A8%E9%9B%86%E3%81%97%E3%80%81%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%82%92%E5%AE%9F%E8%A1%8C%E3%81%97%E3%80%81%E9%96%8B%E7%99%BA%E3%83%84%E3%83%BC%E3%83%AB%E3%81%A8%E7%B5%B1%E5%90%88%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB%E3%80%81IDE%E3%80%81%E3%83%87%E3%82%B9%E3%82%AF%E3%83%88%E3%83%83%E3%83%97%E3%82%A2%E3%83%97%E3%83%AA%E3%80%81%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6%E3%81%A7%E5%88%A9%E7%94%A8%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%99%E3%80%82&theme=530a8be943feaed760f06a08&signature=c9c3df2fbe0f95e42694f2d439ac83c6fc5713b0eedd29ae2da8809ef79faf5f"
+  },
+  "https://docs.astral.sh/ruff/": {
+    "title": "Ruff",
+    "description": "An extremely fast Python linter and code formatter, written in Rust.",
+    "faviconUrl": "https://docs.astral.sh/ruff/assets/favicon.ico",
+    "imageUrl": "https://docs.astral.sh/ruff/assets/Ruff.png"
+  },
+  "https://docs.astral.sh/uv/": {
+    "title": "uv",
+    "description": "uv is an extremely fast Python package and project manager, written in Rust.",
+    "faviconUrl": "https://docs.astral.sh/uv/assets/favicon.ico",
+    "imageUrl": ""
+  },
+  "https://docs.astral.sh/uv/concepts/dependencies/#pep-508": {
+    "title": "Redirecting...",
+    "description": "",
+    "faviconUrl": "https://www.google.com/s2/favicons?domain=docs.astral.sh",
+    "imageUrl": ""
+  },
+  "https://docs.astral.sh/uv/guides/integration/pytorch/": {
+    "title": "Using uv with PyTorch | uv",
+    "description": "A guide to using uv with PyTorch, including installing PyTorch, configuring per-platform and per-accelerator builds, and installing GPU-enabled PyTorch extensions.",
+    "faviconUrl": "https://docs.astral.sh/uv/assets/favicon.ico",
+    "imageUrl": ""
+  },
+  "https://docs.astral.sh/uv/pip/compatibility/#local-version-identifiers": {
+    "title": "Compatibility with pip | uv",
+    "description": "uv is an extremely fast Python package and project manager, written in Rust.",
+    "faviconUrl": "https://docs.astral.sh/uv/assets/favicon.ico",
+    "imageUrl": ""
+  },
+  "https://docs.cursor.com/context/rules": {
+    "title": "Agents Window overview | SpaceXSI Docs",
+    "description": "The Agents Window is the Grok Build desktop app: run agents across repos and the cloud, then plan, build, fix, and review changes alongside an editor.",
+    "faviconUrl": "https://docs.cursor.com/_next/static/media/icon.0u--xrw2p_982.svg?dpl=88d66c354a2d1c653fe98ea8aaf2c1317c08d7e8",
+    "imageUrl": "https://docs.grok.com/api/og?t=eyJ0aXRsZSI6IkFnZW50cyBXaW5kb3cgb3ZlcnZpZXciLCJ2IjoiOCIsInNjb3BlIjoiZ3Jvay1idWlsZCIsInNlY3Rpb24iOiJHcm9rIEJ1aWxkIn0.bsGYPbxfeUaqxx-avy_m5V0n717yZjzmlGGLW6zQis4"
+  },
+  "https://docs.docker.com": {
+    "title": "Home",
+    "description": "Docker Documentation is the official Docker library of resources, manuals, and guides for building applications with containers and running AI agents in isolated sandboxes.",
+    "faviconUrl": "https://docs.docker.com/assets/images/favicon-16x16.png?v=2",
+    "imageUrl": "https://docs.docker.com/images/thumbnail.png"
+  },
+  "https://docs.docker.com/engine/install/ubuntu/": {
+    "title": "Install Docker Engine on Ubuntu",
+    "description": "Jumpstart your client-side server applications with Docker Engine on Ubuntu. This guide details prerequisites and multiple methods to install Docker Engine on Ubuntu.",
+    "faviconUrl": "https://docs.docker.com/assets/images/favicon-16x16.png?v=2",
+    "imageUrl": "https://docs.docker.com/images/thumbnail.png"
+  },
+  "https://docs.github.com/en/actions": {
+    "title": "GitHub Actions documentation - GitHub Docs",
+    "description": "Automate, customize, and execute your software development workflows right in your repository with GitHub Actions. You can discover, create, and share actions to perform any job you'd like, including CI/CD, and combine actions in a completely customized workflow.",
+    "faviconUrl": "https://docs.github.com/assets/cb-345/images/site/favicon.png",
+    "imageUrl": "https://docs.github.com/assets/cb-345/images/social-cards/actions.png"
+  },
+  "https://docs.github.com/ja/actions": {
+    "title": "GitHub Actions ドキュメント - GitHubドキュメント",
+    "description": "GitHub Actionsを使用して、リポジトリ内のソフトウェア開発ワークフローを自動化、カスタマイズ、実行します。 CI/CDを含む好きなジョブを実行してくれるアクションを、見つけたり、作成したり、共有したり、完全にカスタマイズされたワークフロー中でアクションを組み合わせたりできます。",
+    "faviconUrl": "https://docs.github.com/assets/cb-345/images/site/favicon.png",
+    "imageUrl": "https://docs.github.com/assets/cb-345/images/social-cards/actions.png"
+  },
+  "https://docs.gitlab.com/omnibus/settings/smtp.html": {
+    "title": "SMTP settings | GitLab Docs",
+    "description": "Learn more about SMTP settings in the GitLab documentation.",
+    "faviconUrl": "https://docs.gitlab.com/favicon.ico",
+    "imageUrl": ""
+  },
+  "https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#env-vars": {
+    "title": "CUDA Programming Guide — CUDA Programming Guide",
+    "description": "The programming guide to the CUDA model and interface.",
+    "faviconUrl": "https://docs.nvidia.com/cuda/cuda-c-programming-guide/_static/favicon.ico",
+    "imageUrl": "https://www.nvidia.com/content/dam/1x1-00000000.png"
+  },
+  "https://docs.nvidia.com/cuda/cuda-installation-guide-linux/#meta-packages": {
+    "title": "CUDA Installation Guide for Linux — Installation Guide for Linux 13.5 documentation",
+    "description": "The installation instructions for the CUDA Toolkit on Linux.",
+    "faviconUrl": "https://docs.nvidia.com/cuda/_static/favicon.ico",
+    "imageUrl": ""
+  },
+  "https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html#setting-up-nvidia-container-toolkit": {
+    "title": "docs.nvidia.com",
+    "description": "",
+    "faviconUrl": "https://www.google.com/s2/favicons?domain=docs.nvidia.com",
+    "imageUrl": ""
+  },
+  "https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html": {
+    "title": "docs.nvidia.com",
+    "description": "",
+    "faviconUrl": "https://www.google.com/s2/favicons?domain=docs.nvidia.com",
+    "imageUrl": ""
+  },
+  "https://docs.nvidia.com/deeplearning/cudnn/installation/linux.html#additional-package-manager-capabilities": {
+    "title": "docs.nvidia.com",
+    "description": "",
+    "faviconUrl": "https://www.google.com/s2/favicons?domain=docs.nvidia.com",
+    "imageUrl": ""
+  },
+  "https://docs.pytest.org/en/stable/": {
+    "title": "pytest documentation",
+    "description": "",
+    "faviconUrl": "https://docs.pytest.org/en/stable/_static/favicon.png",
+    "imageUrl": ""
+  },
+  "https://docs.python.org/ja/3.13/library/gc.html": {
+    "title": "gc --- ガベージコレクターインターフェース",
+    "description": "このモジュールは、循環ガベージコレクタの無効化・検出頻度の調整・デバッグオブションの設定などを行うインターフェースを提供します。また、検出した到達不能オブジェクトのうち、解放する事ができないオブジェクトを参照する事もできます。循環ガベージコレクタはPythonの参照カウントを補うためのものなので、もしプログラム中で循環参照が発生しない事が明らかな場合には検出をする必要はありません。自動検出は...",
+    "faviconUrl": "https://docs.python.org/ja/3.13/_static/py.svg",
+    "imageUrl": "https://docs.python.org/3.13/ja/_images/social_previews/summary_library_gc_45a611ae.png"
+  },
+  "https://future-architect.github.io/articles/20240726a/": {
+    "title": "2024年版のDockerfileの考え方＆書き方 | フューチャー技術ブログ",
+    "description": "最近はお客さんとの勉強会でDockerのドキュメントをつまみ食いして読むというのをやっていますが、改めて最新版を読んでみて、いろいろ思考が整理されました。",
+    "faviconUrl": "https://future-architect.github.io/favicon.ico",
+    "imageUrl": "https://future-architect.github.io/images/2024/20240726a/docker.drawio.png"
+  },
+  "https://github.com/NVIDIA/tensorflow": {
+    "title": "GitHub - NVIDIA/tensorflow: An Open Source Machine Learning Framework for Everyone",
+    "description": "An Open Source Machine Learning Framework for Everyone  - NVIDIA/tensorflow",
+    "faviconUrl": "https://github.githubassets.com/favicons/favicon.svg",
+    "imageUrl": "https://opengraph.githubassets.com/caa53e8bc42fa584e37e56a290387a0204fb54baf76ea2b7a04b7b44b7f00c58/NVIDIA/tensorflow"
+  },
+  "https://github.com/astral-sh/uv/issues/5182": {
+    "title": "`uv add` rejects pytorch from its index when on mac · Issue #5182 · astral-sh/uv",
+    "description": "I am trying to use uv to add torch to my project's dependencies, but it fails. I am on macOS14.4.1 (ARM). Here is a minimal repro. [project] name = \"test\" version = \"0.1.0\" requires-python = \">=3.1...",
+    "faviconUrl": "https://github.githubassets.com/favicons/favicon.svg",
+    "imageUrl": "https://opengraph.githubassets.com/514c830cf3ac509658ba0c6ef0078c7d16fc48a5351aacbd15b1b451a0c49857/astral-sh/uv/issues/5182"
+  },
+  "https://github.com/astral-sh/uv/releases/tag/0.4.23": {
+    "title": "Release 0.4.23 · astral-sh/uv",
+    "description": "Release Notes\nThis release introduces a revamped system for defining package indexes, as an alternative to the existing pip-style\n--index-url and --extra-index-url configuration options.\nYou can no...",
+    "faviconUrl": "https://github.githubassets.com/favicons/favicon.svg",
+    "imageUrl": "https://opengraph.githubassets.com/d1cdd05136647a564bff528c58042f21865b6f24fff94204417a0fb81189c828/astral-sh/uv/releases/tag/0.4.23"
+  },
+  "https://github.com/facebookresearch/maskrcnn-benchmark/issues/18": {
+    "title": "[Feature request] Make IoU computation more memory efficient · Issue #18 · facebookresearch/maskrcnn-benchmark",
+    "description": "❓ Questions and Help I'm experiencing high GPU memory usage. I made my own COCO dataset and started training with 2 separate models: e2e_faster_rcnn_R_50_FPN_1x.yaml, e2e_faster_rcnn_R_101_FPN_1x.y...",
+    "faviconUrl": "https://github.githubassets.com/favicons/favicon.svg",
+    "imageUrl": "https://opengraph.githubassets.com/9b3cfde41601b52d732ea165e06ede2a40b5df5a3f7487114e349b7abaf7a345/facebookresearch/maskrcnn-benchmark/issues/18"
+  },
+  "https://github.com/huggingface/datasets/tree/main/templates": {
+    "title": "datasets/templates at main · huggingface/datasets",
+    "description": "🤗 The largest hub of ready-to-use datasets for AI models with fast, easy-to-use and efficient data manipulation tools - huggingface/datasets",
+    "faviconUrl": "https://github.githubassets.com/favicons/favicon.svg",
+    "imageUrl": "https://repository-images.githubusercontent.com/250213286/d6f09c00-7066-11eb-88ac-0b319e59658a"
+  },
+  "https://github.com/indygreg/python-build-standalone": {
+    "title": "GitHub - astral-sh/python-build-standalone: Produce redistributable builds of Python",
+    "description": "Produce redistributable builds of Python. Contribute to astral-sh/python-build-standalone development by creating an account on GitHub.",
+    "faviconUrl": "https://github.githubassets.com/favicons/favicon.svg",
+    "imageUrl": "https://opengraph.githubassets.com/2c762a11ec99f6983d3e511daeef4148e463f5f9727d4adeeb24d13c7ddbb870/astral-sh/python-build-standalone"
+  },
+  "https://github.com/indygreg/python-build-standalone/releases": {
+    "title": "Releases · astral-sh/python-build-standalone",
+    "description": "Produce redistributable builds of Python. Contribute to astral-sh/python-build-standalone development by creating an account on GitHub.",
+    "faviconUrl": "https://github.githubassets.com/favicons/favicon.svg",
+    "imageUrl": "https://opengraph.githubassets.com/2c762a11ec99f6983d3e511daeef4148e463f5f9727d4adeeb24d13c7ddbb870/astral-sh/python-build-standalone"
+  },
+  "https://github.com/minio/mc": {
+    "title": "GitHub - minio/mc: Unix like utilities for object store",
+    "description": "Unix like utilities for object store. Contribute to minio/mc development by creating an account on GitHub.",
+    "faviconUrl": "https://github.githubassets.com/favicons/favicon.svg",
+    "imageUrl": "https://opengraph.githubassets.com/6359649f1dbd3f8369833976a66169f8892131c63cb80e0aa2453a9e9f64ced8/minio/mc"
+  },
+  "https://github.com/mjun0812/MLflow-Docker": {
+    "title": "GitHub - mjun0812/MLflow-Docker: A production-ready MLflow Tracking Server running on Docker compose with MySQL backend and S3-compatible artifact storage (RustFS).",
+    "description": "A production-ready MLflow Tracking Server running on Docker compose with MySQL backend and S3-compatible artifact storage (RustFS). - mjun0812/MLflow-Docker",
+    "faviconUrl": "https://github.githubassets.com/favicons/favicon.svg",
+    "imageUrl": "https://opengraph.githubassets.com/3ad5d91e498fb19542358a07389501441575c3ea9ca19430637eb0ae466b9002/mjun0812/MLflow-Docker"
+  },
+  "https://github.com/mjun0812/Pytorch-Image-Load-Speed": {
+    "title": "GitHub - mjun0812/Pytorch-Image-Load-Speed",
+    "description": "Contribute to mjun0812/Pytorch-Image-Load-Speed development by creating an account on GitHub.",
+    "faviconUrl": "https://github.githubassets.com/favicons/favicon.svg",
+    "imageUrl": "https://opengraph.githubassets.com/dfd4b31a5266673cd6a8cf5c5c1a91bbeac57c94dadf55576855ff365885812f/mjun0812/Pytorch-Image-Load-Speed"
+  },
+  "https://github.com/mjun0812/RobotoMonoJP": {
+    "title": "GitHub - mjun0812/RobotoMonoJP: Roboto Mono + IBM Plex Sans JP",
+    "description": "Roboto Mono + IBM Plex Sans JP. Contribute to mjun0812/RobotoMonoJP development by creating an account on GitHub.",
+    "faviconUrl": "https://github.githubassets.com/favicons/favicon.svg",
+    "imageUrl": "https://opengraph.githubassets.com/6d2b01af286c16a0d8438d0196d183135db3a97cbcf7a99974f3470e80f33fb6/mjun0812/RobotoMonoJP"
+  },
+  "https://github.com/mjun0812/flash-attention-prebuild-wheels": {
+    "title": "GitHub - mjun0812/flash-attention-prebuild-wheels: Provide with pre-build flash-attention 2 and 3 package wheels on Linux and Windows using GitHub Actions",
+    "description": "Provide with pre-build flash-attention 2 and 3 package wheels on Linux and Windows using GitHub Actions - mjun0812/flash-attention-prebuild-wheels",
+    "faviconUrl": "https://github.githubassets.com/favicons/favicon.svg",
+    "imageUrl": "https://opengraph.githubassets.com/4de81cb00218037c8f4b6db08b9e6debda7fd7b9ec94974339755b753785cd22/mjun0812/flash-attention-prebuild-wheels"
+  },
+  "https://github.com/mjun0812/flash-attention-prebuild-wheels/actions/runs/24447352042": {
+    "title": "github.com",
+    "description": "",
+    "faviconUrl": "https://www.google.com/s2/favicons?domain=github.com",
+    "imageUrl": ""
+  },
+  "https://github.com/mjun0812/flash-attention-prebuild-wheels/actions/runs/26828098662": {
+    "title": "Merge pull request #114 from mjun0812/chore/matrix-arm64-fa2-ghhosted · mjun0812/flash-attention-prebuild-wheels@22538b8",
+    "description": "Provide with pre-build flash-attention 2 and 3 package wheels on Linux and Windows using GitHub Actions - Merge pull request #114 from mjun0812/chore/matrix-arm64-fa2-ghhosted · mjun0812/flash-atte...",
+    "faviconUrl": "https://github.githubassets.com/favicons/favicon.svg",
+    "imageUrl": "https://opengraph.githubassets.com/4de81cb00218037c8f4b6db08b9e6debda7fd7b9ec94974339755b753785cd22/mjun0812/flash-attention-prebuild-wheels"
+  },
+  "https://github.com/mjun0812/flash-attention-prebuild-wheels/actions/runs/27098881346": {
+    "title": "chore(matrix/arm64): scope to remaining FA3 missing pairs for v0.9.40 · mjun0812/flash-attention-prebuild-wheels@8370611",
+    "description": "Provide with pre-build flash-attention 2 and 3 package wheels on Linux and Windows using GitHub Actions - chore(matrix/arm64): scope to remaining FA3 missing pairs for v0.9.40 · mjun0812/flash-atte...",
+    "faviconUrl": "https://github.githubassets.com/favicons/favicon.svg",
+    "imageUrl": "https://opengraph.githubassets.com/4de81cb00218037c8f4b6db08b9e6debda7fd7b9ec94974339755b753785cd22/mjun0812/flash-attention-prebuild-wheels"
+  },
+  "https://github.com/mjun0812/hf-model-cleanup-experiment": {
+    "title": "GitHub - mjun0812/hf-model-cleanup-experiment: 🧪 Hugging Face のモデルをCPU RAM/GPU VRAMから解放する方法を検証するリポジトリ | A verification repository for unloading Hugging Face models from CPU RAM/GPU VRAM memory",
+    "description": "🧪 Hugging Face のモデルをCPU RAM/GPU VRAMから解放する方法を検証するリポジトリ | A verification repository for unloading Hugging Face models from CPU RAM/GPU VRAM memory - mjun0812/hf-model-cleanup-experiment",
+    "faviconUrl": "https://github.githubassets.com/favicons/favicon.svg",
+    "imageUrl": "https://opengraph.githubassets.com/1b03bc5e6b03d50e2d0b2af58e73365b04d82cb7c8ec5bb24e8e243600b0ec19/mjun0812/hf-model-cleanup-experiment"
+  },
+  "https://github.com/mjun0812/mjun0812.github.io": {
+    "title": "GitHub - mjun0812/mjun0812.github.io",
+    "description": "Contribute to mjun0812/mjun0812.github.io development by creating an account on GitHub.",
+    "faviconUrl": "https://github.githubassets.com/favicons/favicon.svg",
+    "imageUrl": "https://opengraph.githubassets.com/86749bd9bdf78c4628732809f84ab98d8c08c4f5bc97b2d701e2ead48cf56c00/mjun0812/mjun0812.github.io"
+  },
+  "https://github.com/mjun0812/python-copier-template": {
+    "title": "GitHub - mjun0812/python-copier-template: A simple modern Python project template powered by Copier with uv, Docker, Claude Code, Cursor, devcontainer, GitHub Actions, and pre-commit support.",
+    "description": "A simple modern Python project template powered by Copier with uv, Docker, Claude Code, Cursor, devcontainer, GitHub Actions, and pre-commit support. - mjun0812/python-copier-template",
+    "faviconUrl": "https://github.githubassets.com/favicons/favicon.svg",
+    "imageUrl": "https://opengraph.githubassets.com/b2437c8c881ed9c7062068c00a0fd64a254981319ec796ed48fed62ff79a95ac/mjun0812/python-copier-template"
+  },
+  "https://github.com/mjun0812/python-project-template": {
+    "title": "GitHub - mjun0812/python-project-template: A simple modern Python project template with uv, Docker, Claude Code, Cursor, devcontainer, GitHub Actions, and pre-commit support.",
+    "description": "A simple modern Python project template with uv, Docker, Claude Code, Cursor, devcontainer, GitHub Actions, and pre-commit support. - mjun0812/python-project-template",
+    "faviconUrl": "https://github.githubassets.com/favicons/favicon.svg",
+    "imageUrl": "https://opengraph.githubassets.com/a2b95683e4d1157e014aa34e948be11b7a46d5635b81a2b48f2c45055f3831df/mjun0812/python-project-template"
+  },
+  "https://github.com/nginx-proxy/nginx-proxy": {
+    "title": "GitHub - nginx-proxy/nginx-proxy: Automated Nginx Reverse Proxy for Docker",
+    "description": "Automated Nginx Reverse Proxy for Docker. Contribute to nginx-proxy/nginx-proxy development by creating an account on GitHub.",
+    "faviconUrl": "https://github.githubassets.com/favicons/favicon.svg",
+    "imageUrl": "https://opengraph.githubassets.com/df569dd86752b8b0f58d51485026f92b25fc8c8280291c5ab1d7a12bfa2c7751/nginx-proxy/nginx-proxy"
+  },
+  "https://github.com/pre-commit/mirrors-mypy": {
+    "title": "GitHub - pre-commit/mirrors-mypy: Mirror of mypy for pre-commit",
+    "description": "Mirror of mypy for pre-commit. Contribute to pre-commit/mirrors-mypy development by creating an account on GitHub.",
+    "faviconUrl": "https://github.githubassets.com/favicons/favicon.svg",
+    "imageUrl": "https://opengraph.githubassets.com/b12f4f3a51a952eba4445aa0145420279264707a674990c5f0e74b5acea0215f/pre-commit/mirrors-mypy"
+  },
+  "https://github.com/pytorch/examples/tree/main/imagenet": {
+    "title": "examples/imagenet at main · pytorch/examples",
+    "description": "A set of examples around pytorch in Vision, Text, Reinforcement Learning, etc. - pytorch/examples",
+    "faviconUrl": "https://github.githubassets.com/favicons/favicon.svg",
+    "imageUrl": "https://opengraph.githubassets.com/cb11fc39f29d219513dae95b1006f5fb90ca721905d682c1812f66d9a7251ced/pytorch/examples"
+  },
+  "https://github.com/pytorch/vision/releases/tag/v0.16.0": {
+    "title": "Release TorchVision 0.16 - Transforms speedups, CutMix/MixUp, and MPS support! · pytorch/vision",
+    "description": "Highlights\n[BETA] Transforms and augmentations\n\nMajor speedups\nThe new transforms in torchvision.transforms.v2 support image classification, segmentation, detection, and video tasks. They are now 1...",
+    "faviconUrl": "https://github.githubassets.com/favicons/favicon.svg",
+    "imageUrl": "https://opengraph.githubassets.com/f33e652482a4eb1835e1855bf954fced38125605a114b91e5fa9d22efb010f76/pytorch/vision/releases/tag/v0.16.0"
+  },
+  "https://github.com/rustfs/rustfs": {
+    "title": "GitHub - rustfs/rustfs: RustFS is an open-source, S3-compatible high-performance object storage system supporting migration and coexistence with other S3-compatible platforms such as MinIO and Ceph.",
+    "description": "RustFS is an open-source, S3-compatible high-performance object storage system supporting migration and coexistence with other S3-compatible platforms such as MinIO and Ceph. - rustfs/rustfs",
+    "faviconUrl": "https://github.githubassets.com/favicons/favicon.svg",
+    "imageUrl": "https://repository-images.githubusercontent.com/722597620/0fa936a2-8164-4f53-867f-def4beb64b21"
+  },
+  "https://github.com/shunk031/huggingface-datasets_JGLUE/tree/main": {
+    "title": "GitHub - shunk031/huggingface-datasets_JGLUE: JGLUE: Japanese General Language Understanding Evaluation for huggingface datasets",
+    "description": "JGLUE: Japanese General Language Understanding Evaluation for huggingface datasets - shunk031/huggingface-datasets_JGLUE",
+    "faviconUrl": "https://github.githubassets.com/favicons/favicon.svg",
+    "imageUrl": "https://opengraph.githubassets.com/b5c8d93929a1c8f3ee6845f50b8a0518b4f8cb0614658e577bf437f18b3a557c/shunk031/huggingface-datasets_JGLUE"
+  },
+  "https://gregoryszorc.com/docs/python-build-standalone/main/": {
+    "title": "Python Standalone Builds — python-build-standalone  documentation",
+    "description": "",
+    "faviconUrl": "",
+    "imageUrl": ""
+  },
+  "https://huggingface.co/datasets/sbintuitions/JMTEB/blob/main/JMTEB.py": {
+    "title": "huggingface.co",
+    "description": "",
+    "faviconUrl": "https://www.google.com/s2/favicons?domain=huggingface.co",
+    "imageUrl": ""
+  },
+  "https://huggingface.co/docs/datasets/audio_dataset#audiofolder": {
+    "title": "Create an audio dataset · Hugging Face",
+    "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+    "faviconUrl": "https://www.google.com/s2/favicons?domain=huggingface.co",
+    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/docs/datasets/audio_dataset.png"
+  },
+  "https://huggingface.co/docs/datasets/create_dataset#folder-based-builders": {
+    "title": "Create a dataset · Hugging Face",
+    "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+    "faviconUrl": "https://www.google.com/s2/favicons?domain=huggingface.co",
+    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/docs/datasets/create_dataset.png"
+  },
+  "https://huggingface.co/docs/datasets/create_dataset#from-python-dictionaries": {
+    "title": "Create a dataset · Hugging Face",
+    "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+    "faviconUrl": "https://www.google.com/s2/favicons?domain=huggingface.co",
+    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/docs/datasets/create_dataset.png"
+  },
+  "https://huggingface.co/docs/datasets/dataset_script": {
+    "title": "huggingface.co",
+    "description": "",
+    "faviconUrl": "https://www.google.com/s2/favicons?domain=huggingface.co",
+    "imageUrl": ""
+  },
+  "https://huggingface.co/docs/datasets/image_dataset#imagefolder": {
+    "title": "Create an image dataset · Hugging Face",
+    "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+    "faviconUrl": "https://www.google.com/s2/favicons?domain=huggingface.co",
+    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/docs/datasets/image_dataset.png"
+  },
+  "https://huggingface.co/docs/datasets/loading#local-and-remote-files": {
+    "title": "Load · Hugging Face",
+    "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+    "faviconUrl": "https://www.google.com/s2/favicons?domain=huggingface.co",
+    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/docs/datasets/loading.png"
+  },
+  "https://huggingface.co/docs/datasets/package_reference/builder_classes": {
+    "title": "Builder classes · Hugging Face",
+    "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+    "faviconUrl": "https://www.google.com/s2/favicons?domain=huggingface.co",
+    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/docs/datasets/package_reference/builder_classes.png"
+  },
+  "https://man7.org/linux/man-pages/man3/mallopt.3.html": {
+    "title": "mallopt(3) - Linux manual page",
+    "description": "",
+    "faviconUrl": "https://www.google.com/s2/favicons?domain=man7.org",
+    "imageUrl": "https://man7.org/tlpi/cover/TLPI-front-cover-vsmall.png"
+  },
+  "https://medium.com/nvidiajapan/nvidia-docker-って今どうなってるの-20-09-版-558fae883f44": {
+    "title": "medium.com",
+    "description": "",
+    "faviconUrl": "https://www.google.com/s2/favicons?domain=medium.com",
+    "imageUrl": ""
+  },
+  "https://mjunya.com/posts/2024-08-22-python-uv-pytorch/": {
+    "title": "uvでPyTorchのCPU / CUDAバージョンを環境ごとに管理する | MJUN Tech Note",
+    "description": "とあるエンジニアの技術ノートです",
+    "faviconUrl": "https://mjunya.com/favicon.ico",
+    "imageUrl": ""
+  },
+  "https://mjunya.com/posts/2024-10-22-python-uv-pytorch-2": {
+    "title": "uvでPyTorchのCPU/CUDAバージョンを環境ごとに管理する その2 | MJUN Tech Note",
+    "description": "とあるエンジニアの技術ノートです",
+    "faviconUrl": "https://mjunya.com/favicon.ico",
+    "imageUrl": ""
+  },
+  "https://nikkie-ftnext.hatenablog.com/entry/uv-0.3.0-release-awesome-future-python-project-package-manager": {
+    "title": "uv 0.3.0リリース、Pythonプロジェクト管理ツールのすがた！ uv、お前、Ryeを屠るのか... - nikkie-ftnextの日記",
+    "description": "はじめに 黄前久美子部長、お誕生日おめでとうございます！！ nikkieです1 今週のPyCoder's Weekly (#643)を読んでいたところ、めちゃ驚く記事が飛び込んできました。 この記事を読んでぶち上がったテンションでの走り書きです。 uv導入のための検証兼素振りは別途やりたいなと思っています。 目次 はじめに 目次 uv、パッケージインストーラのすがた uv、パッケージマネージャのすがた Python開発に必要なすべてをまとめてきている！ 終わりに uv、パッケージインストーラのすがた uvは「高速なpip」として認識していました。 Rustで実装されているので速いという理解です…",
+    "faviconUrl": "https://nikkie-ftnext.hatenablog.com/icon/favicon",
+    "imageUrl": "https://ogimage.blog.st-hatena.com/8599973812319890363/6802340630900210573/1724251754"
+  },
+  "https://note.com/hroy/n/n6ac47a8730f0": {
+    "title": "Linuxでメモリ使用量が増えがちな際に見直したい環境変数｜Roy",
+    "description": "先日、とあるコードで何故か使用メモリが増え続けるという事象に遭遇したので、その時有効だった方法を紹介します。  尚、おそらくLinux環境でglibcを使っている場合のみ関係すると思われます。  当てはまりそうな状況  ・Linux、glibc環境で動作している（Dockerで動かしている場合などはベースイメージに注意） ・沢山処理をしている ・数MB-数十MB程度のオブジェクトを大量に作ったり削除したりする  実証コード        \n    これを実行した結果がこちら。   1 ❯ python increase_memory_usage.py \nstart rss: 11139",
+    "faviconUrl": "https://assets.st-note.com/poc-image/manual/note-common-images/production/svg/production.ico",
+    "imageUrl": "https://assets.st-note.com/production/uploads/images/11050397/profile_38be075309f237e98abf0b549a63ae1d.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+  },
+  "https://note.com/sakachan333/n/n76ac771c7504": {
+    "title": "MinIOのDockerイメージ配布停止を受けて、RustFSに移行しました｜坂下 竜馬",
+    "description": "こんにちは。 株式会社Digeonでエンジニアをしている坂下です。  MinIO公式が、Dockerイメージの配布を停止する方針を明言しました。      ちょうど最近、テスト信頼性・ローカル開発の利便性向上を目的としてアプリケーションにMinIOを導入した記事を書いたのですが、その矢先にこのようなニュースが目に飛び込んできたので驚きでした。  MinIO導入の記事はこちら↓ \n 今回のDockerイメージ配布停止により、さまざまな懸念が生じています。 最新版のイメージが公開されなくなることによるセキュリティリスクはもちろん、たとえばDocker Hubのイメージが突然消える可能性など",
+    "faviconUrl": "https://assets.st-note.com/poc-image/manual/note-common-images/production/svg/production.ico",
+    "imageUrl": "https://assets.st-note.com/production/uploads/images/230108478/rectangle_large_type_2_8a81e920432cf52f6c9c7d3f974ec8fc.jpeg?fit=bounds&quality=85&width=1280"
+  },
+  "https://pre-commit.com/": {
+    "title": "pre-commit",
+    "description": "",
+    "faviconUrl": "https://pre-commit.com/favicon.ico",
+    "imageUrl": ""
+  },
+  "https://pytorch.org/docs/stable/generated/torch.cuda.empty_cache.html": {
+    "title": "pytorch.org",
+    "description": "",
+    "faviconUrl": "https://www.google.com/s2/favicons?domain=pytorch.org",
+    "imageUrl": ""
+  },
+  "https://pytorch.org/docs/stable/jit.html": {
+    "title": "Redirecting…",
+    "description": "",
+    "faviconUrl": "https://www.google.com/s2/favicons?domain=pytorch.org",
+    "imageUrl": ""
+  },
+  "https://pytorch.org/docs/stable/jit_unsupported.html#jit-unsupported": {
+    "title": "Redirecting…",
+    "description": "",
+    "faviconUrl": "https://www.google.com/s2/favicons?domain=pytorch.org",
+    "imageUrl": ""
+  },
+  "https://pytorch.org/tutorials/beginner/Intro_to_TorchScript_tutorial.html": {
+    "title": "pytorch.org",
+    "description": "",
+    "faviconUrl": "https://www.google.com/s2/favicons?domain=pytorch.org",
+    "imageUrl": ""
+  },
+  "https://pytorch.org/vision/stable/auto_examples/transforms/plot_transforms_getting_started.html": {
+    "title": "Getting started with transforms v2 — Torchvision 0.29 documentation",
+    "description": "",
+    "faviconUrl": "https://www.google.com/s2/favicons?domain=pytorch.org",
+    "imageUrl": ""
+  },
+  "https://pytorch.org/vision/stable/transforms.html#v2-api-reference-recommended": {
+    "title": "Transforming images, videos, boxes and more — Torchvision 0.29 documentation",
+    "description": "",
+    "faviconUrl": "https://www.google.com/s2/favicons?domain=pytorch.org",
+    "imageUrl": ""
+  },
+  "https://qiita.com/MasafumiTsuyuki/items/9e03e285d4b9e0c41a7c": {
+    "title": "MLflowを利用して機械学習チームで共有可能な実験管理をする方法 - Qiita",
+    "description": "はじめに こんにちは，(株)日立製作所 研究開発グループ サービスコンピューティング研究部の露木です。 機械学習モデルの開発・運用にはモデルのアルゴリズム，ハイパーパラメータや精度指標を記録し，後から再現できるように整理する「実験管理」が重要です。実験管理は従来，データサ...",
+    "faviconUrl": "https://cdn.qiita.com/assets/favicons/public/production-c620d3e403342b1022967ba5e3db1aaa.ico",
+    "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY1NDEyMTklMkZiMDRjMDdmYTFlYTY0MWJhOTU3NzIzNTllZGIzNjk5NWVjZDE2ZGRiJTJGeF9sYXJnZS5wbmclM0YxNTg1NzI1MTg3P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz0xOWY3YzAzNjBkMzkyNDkzYTJkMTRmMDIyMDQ0NDUxNg%26blend-x%3D120%26blend-y%3D462%26blend-w%3D90%26blend-h%3D90%26blend-mode%3Dnormal%26mark64%3DaHR0cHM6Ly9xaWl0YS1vcmdhbml6YXRpb24taW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1vcmdhbml6YXRpb24taW1hZ2UlMkY0NzZiY2I2OGI4NjU4NzBjODgxYTk4ZjNlOTRhZjliOGMzNzBiNmFhJTJGb3JpZ2luYWwuanBnJTNGMTY4MDE1MjI4OD9peGxpYj1yYi00LjEuMSZ3PTQ0Jmg9NDQmZml0PWNyb3AmbWFzaz1jb3JuZXJzJmNvcm5lci1yYWRpdXM9OCZiZz1GRkZGRkYmYm9yZGVyPTIlMkNGRkZGRkYmZm09cG5nMzImcz01ZGFkYzM0ZThhYzg2NzNiMzQ4YTkwY2Y1ZTIxODFlMQ%26mark-x%3D186%26mark-y%3D515%26mark-w%3D40%26mark-h%3D40%26s%3D6a3fe217a4d25b3f6d5862e5ae94b58f?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9TUxmbG93JUUzJTgyJTkyJUU1JTg4JUE5JUU3JTk0JUE4JUUzJTgxJTk3JUUzJTgxJUE2JUU2JUE5JTlGJUU2JUEyJUIwJUU1JUFEJUE2JUU3JUJGJTkyJUUzJTgzJTgxJUUzJTgzJUJDJUUzJTgzJUEwJUUzJTgxJUE3JUU1JTg1JUIxJUU2JTlDJTg5JUU1JThGJUFGJUU4JTgzJUJEJUUzJTgxJUFBJUU1JUFFJTlGJUU5JUE4JTkzJUU3JUFFJUExJUU3JTkwJTg2JUUzJTgyJTkyJUUzJTgxJTk5JUUzJTgyJThCJUU2JTk2JUI5JUU2JUIzJTk1JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9ODZmODBmNjU1YzQ5NGFmY2Y3MGQyZDQyNTVlYzQ4NmU&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBNYXNhZnVtaVRzdXl1a2kmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz01ZjBhYzI4ZjBlMWU4N2E3ZWQ5ZjdlMmE4YzFiOWU5ZA&blend-x=242&blend-y=454&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&txt64=5qCq5byP5Lya56S-5pel56uL6KO95L2c5omA44CATHVtYWRhIERhdGEgU2NpZW5jZSBMYWIu&txt-x=242&txt-y=539&txt-width=838&txt-clip=end%2Cellipsis&txt-color=%233A3C3C&txt-font=Hiragino%20Sans%20W6&txt-size=28&s=305e48732ee3153f3621c96bb04415b2"
+  },
+  "https://qiita.com/oyahiroki/items/662ed10ab3f8d4bf8f61": {
+    "title": "Hugging Face で Wikipediaのデータを Dataset として公開する - Qiita",
+    "description": "JSONデータ Wikipedia のダンプファイルから以下のような改行区切りJSONファイルを作成したとします。 jawiki-20230101-pages-articles-multistream_type1.jsonl (読みやすいように成形済み) { \"...",
+    "faviconUrl": "https://cdn.qiita.com/assets/favicons/public/production-c620d3e403342b1022967ba5e3db1aaa.ico",
+    "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYxMTAyNjUlMkY0NjM4Yjg5NmQ5YjI4OTMzN2VmZTU3OWI1ZjU5MWRlMjM4NWQ1NTVkJTJGbGFyZ2UucG5nJTNGMTU5NzY2ODcyNj9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9ZjlhN2ZmYmQxM2ZhZjQxMmJiNzcyMTEwY2M0MmI5ODg%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D0fd48d41877bd5e535b710562ecf5c75?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9SHVnZ2luZyUyMEZhY2UlMjAlRTMlODElQTclMjBXaWtpcGVkaWElRTMlODElQUUlRTMlODMlODclRTMlODMlQkMlRTMlODIlQkYlRTMlODIlOTIlMjBEYXRhc2V0JTIwJUUzJTgxJUE4JUUzJTgxJTk3JUUzJTgxJUE2JUU1JTg1JUFDJUU5JTk2JThCJUUzJTgxJTk5JUUzJTgyJThCJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9NWQyZmQ5NTMwMjdkZGNjN2U4N2E4ZDI5OWU3NDBmOGI&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBveWFoaXJva2kmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz0yMDk0ZTI3Mjg4NDU2YmZlZTMwZjZlMmU5NjhiNzRjMw&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=6d16a75998217ba7197160d75b3365bb"
+  },
+  "https://qiita.com/tag1216/items/db5adcf1ddcb67cfefc8": {
+    "title": "Pythonでconcurrent.futuresを使った並列タスク実行 - Qiita",
+    "description": "concurrent.futuresモジュールの概要 Python3.2で追加されたconcurrent.futuresモジュールは、複数の処理を並列実行するための機能を提供します。 Pythonには他にthreadingとmultiprocessingというモジュールが...",
+    "faviconUrl": "https://cdn.qiita.com/assets/favicons/public/production-c620d3e403342b1022967ba5e3db1aaa.ico",
+    "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFtYXpvbmF3cy5jb20lMkYwJTJGMzUxOTIlMkZwcm9maWxlLWltYWdlcyUyRjE0NzM2ODY2MzY_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWRkNWIzMmQzMTFlOWYyNWMwOTE2YjU3ZWM0MmQ0ZmU2%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D1350b9c8f3a4ec2e591d305e1ef8cb69?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9UHl0aG9uJUUzJTgxJUE3Y29uY3VycmVudC5mdXR1cmVzJUUzJTgyJTkyJUU0JUJEJUJGJUUzJTgxJUEzJUUzJTgxJTlGJUU0JUI4JUE2JUU1JTg4JTk3JUUzJTgyJUJGJUUzJTgyJUI5JUUzJTgyJUFGJUU1JUFFJTlGJUU4JUExJThDJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9MjFlYzQzOTJiZDEwMTY3YzRjZmUyYjk0NTA1YjQ1NTc&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB0YWcxMjE2JnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9NjUwZjA4ZWM5MTYzYjk3ZDRlYzA4ZDhmYTEzNjdkY2Y&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=a784ade04ec9f64b5115e53c2489ec30"
+  },
+  "https://qiita.com/ttiger55/items/5e1d5a3405d2b3ef8f40": {
+    "title": "qiita.com",
+    "description": "",
+    "faviconUrl": "https://www.google.com/s2/favicons?domain=qiita.com",
+    "imageUrl": ""
+  },
+  "https://qiita.com/tttamaki/items/4f369633b7f53f5131a1": {
+    "title": "起動中のDockerコンテナでGPUが使えてたのにしばらくすると使えなくなる（Failed to initialize NVML: Unknown Errorになる） - Qiita",
+    "description": "Dockerコンテナを立ち上げてでGPUが使えてたのに，しばらくするといつの間にかGPUが使えなくなる（Failed to initialize NVML: Unknown Errorになる，torch.cuda.is_available()がfalseになる）という現象に...",
+    "faviconUrl": "https://cdn.qiita.com/assets/favicons/public/production-c620d3e403342b1022967ba5e3db1aaa.ico",
+    "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGNDQ4MzUlMkZwcm9maWxlLWltYWdlcyUyRjE2MDE3OTYxNDQ_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTE0NmI3YTc4MGJiMGJhMTU4MzhkZGI1NDBiMWE4Yjdj%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D47bcd2c85921c3c773d3231f9ebb28a6?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU4JUI1JUI3JUU1JThCJTk1JUU0JUI4JUFEJUUzJTgxJUFFRG9ja2VyJUUzJTgyJUIzJUUzJTgzJUIzJUUzJTgzJTg2JUUzJTgzJThBJUUzJTgxJUE3R1BVJUUzJTgxJThDJUU0JUJEJUJGJUUzJTgxJTg4JUUzJTgxJUE2JUUzJTgxJTlGJUUzJTgxJUFFJUUzJTgxJUFCJUUzJTgxJTk3JUUzJTgxJUIwJUUzJTgyJTg5JUUzJTgxJThGJUUzJTgxJTk5JUUzJTgyJThCJUUzJTgxJUE4JUU0JUJEJUJGJUUzJTgxJTg4JUUzJTgxJUFBJUUzJTgxJThGJUUzJTgxJUFBJUUzJTgyJThCJUVGJUJDJTg4RmFpbGVkJTIwdG8lMjBpbml0aWFsaXplJTIwTlZNTCVFMiU4MCVBNiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWRlNjI0YjAwZmU3NjkxMDZhYTRiMjJjZTM3ZDZkMWE0&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB0dHRhbWFraSZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTMyYWFlMTcxZGVhZjdkYjE3NmI1ZjEwZDhmMjlhYTcy&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=346d6d75238232d17e089d99e7911e2b"
+  },
+  "https://qiita.com/yitakura731/items/36a2ba117ccbc8792aa7": {
+    "title": "Dockerコンテナの実行ユーザーと権限の関係 - Qiita",
+    "description": "最近、Dockerのコンテナの実行ユーザーと権限の関係について調べ直したので、内容をまとめました。 検証対象のDockerのバージョンは20.10.12です。 何かお気づきの点があればコメントいただけるとありがたいです 前提知識：Linuxのアクセス権の確認方法 こ...",
+    "faviconUrl": "https://cdn.qiita.com/assets/favicons/public/production-c620d3e403342b1022967ba5e3db1aaa.ico",
+    "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoNi5nb29nbGV1c2VyY29udGVudC5jb20lMkYtc3NMMDFBZHFoWk0lMkZBQUFBQUFBQUFBSSUyRkFBQUFBQUFBQUFBJTJGQUNldm9RUDhheXhOMDJ0UmphcW5nTkRCLUFfNktZVEpZZyUyRm1vJTJGcGhvdG8uanBnJTNGc3olM0Q1MD9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9ZDk1YWUwZGRmZTg4YWM2M2VhNWU4ODBkNDFhMjcyN2E%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D1bcac55e9feb1657c24c148d801ccb48?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9RG9ja2VyJUUzJTgyJUIzJUUzJTgzJUIzJUUzJTgzJTg2JUUzJTgzJThBJUUzJTgxJUFFJUU1JUFFJTlGJUU4JUExJThDJUUzJTgzJUE2JUUzJTgzJUJDJUUzJTgyJUI2JUUzJTgzJUJDJUUzJTgxJUE4JUU2JUE4JUE5JUU5JTk5JTkwJUUzJTgxJUFFJUU5JTk2JUEyJUU0JUJGJTgyJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9NGIwZTk3M2U0ODExMGQ4ZjhkYWVmZjE0MTg0ZDY4ZDY&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB5aXRha3VyYTczMSZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWFjODhjYWQyNmE4Y2ZjZTI4N2I4OTE2MmQwYWMzNzdi&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=a708a8dd0b3dead6f04f86a097726ed9"
+  },
+  "https://qiita.com/yohm/items/047b2e68d008ebb0f001": {
+    "title": "dockerでvolumeをマウントしたときのファイルのowner問題 - Qiita",
+    "description": "dockerでvolumeをマウントするときの問題点 docker runするときに-vオプションをつけることによってホストのディレクトリをコンテナ内にマウントすることができる。 ホスト側のファイルをコンテナ内で使いたい場合や、逆にコンテナで作ったファイルにホストからアク...",
+    "faviconUrl": "https://cdn.qiita.com/assets/favicons/public/production-c620d3e403342b1022967ba5e3db1aaa.ico",
+    "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFtYXpvbmF3cy5jb20lMkYwJTJGMjg3OTIlMkZwcm9maWxlLWltYWdlcyUyRjE1NTA0NzE0MDQ_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWE0YzMyNDMwZDVlMTc4MWVlY2E5ZjVmMzg5NTQ2ZTRk%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D00116ba1c98065e219dc8ff2d3bb5f37?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9ZG9ja2VyJUUzJTgxJUE3dm9sdW1lJUUzJTgyJTkyJUUzJTgzJTlFJUUzJTgyJUE2JUUzJTgzJUIzJUUzJTgzJTg4JUUzJTgxJTk3JUUzJTgxJTlGJUUzJTgxJUE4JUUzJTgxJThEJUUzJTgxJUFFJUUzJTgzJTk1JUUzJTgyJUExJUUzJTgyJUE0JUUzJTgzJUFCJUUzJTgxJUFFb3duZXIlRTUlOTUlOEYlRTklQTElOEMmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz0yOTQ2Y2Q5ZTMwYTExYTk2NGEyNjEwM2I2NWFlZDVlNQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB5b2htJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9YmNkMDc5NTI4NGJlNDY5MWEyMjJmNGE3NDBjOWNiMjY&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=20fc33eb513aaaf218cdf16fc1059397"
+  },
+  "https://raw.githubusercontent.com/indygreg/python-build-standalone/latest-release/latest-release.json": {
+    "title": "raw.githubusercontent.com",
+    "description": "",
+    "faviconUrl": "https://www.google.com/s2/favicons?domain=raw.githubusercontent.com",
+    "imageUrl": ""
+  },
+  "https://support.google.com/a/answer/2956491?hl=ja": {
+    "title": "SMTP リレーで送信するメールを Google 経由にルーティングする  |  Gmail  |  Google Workspace Help",
+    "description": "",
+    "faviconUrl": "https://www.gstatic.com/devrel-devsite/prod/v44f2b410b630921124fa07b0778c464f7712d8f06e1bd27c873fa41e09eb5079/workspace/images/favicon.png",
+    "imageUrl": "https://www.gstatic.com/devrel-devsite/prod/v44f2b410b630921124fa07b0778c464f7712d8f06e1bd27c873fa41e09eb5079/workspace/images/lockup.svg"
+  },
+  "https://techtekt.persol-career.co.jp/entry/tech/240523_01": {
+    "title": "Ryeに見る自己完結型Pythonとライセンスの話 - techtekt（テックテクト） | パーソルキャリアのDevelopers Blog",
+    "description": "目次 目次 はじめに 検証環境 pyenv + Poetryのインストールとプロジェクト作成 pyenvのインストール Poetryのインストール プロジェクト作成 Ryeのインストールとプロジェクト作成 インストール プロジェクト作成 pyenv環境とRye環境のPythonの挙動の違い readlineモジュール なぜRyeのPythonはlibeditを使用するのか pyenvよるPythonのインストール RyeによるPythonのインストール ライセンスの問題 ユーザへの影響 まとめ はじめに Pythonの開発において、pyenvによるバージョンの切り替えと、Poetryによるプロ…",
+    "faviconUrl": "https://techtekt.persol-career.co.jp/icon/favicon",
+    "imageUrl": "https://cdn.image.st-hatena.com/image/scale/9670776e3c925d33ec3fae2ab4e875c2c8058a20/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fc%2Fchiakimori%2F20240517%2F20240517211450.png"
+  },
+  "https://www.amazon.co.jp/dp/B07N878W4L?tag=mjun-22": {
+    "title": "Amazon.co.jp: S.PELLEGRINO（サンペレグリノ）炭酸水　缶 330mlｘ24本　イタリア直輸入品　ノンアルコール飲料　プレーン | イタリア直輸入品, ノンアルコール飲料 : 食品・飲料・お酒",
+    "description": "Amazon.co.jp: S.PELLEGRINO（サンペレグリノ）炭酸水　缶 330mlｘ24本　イタリア直輸入品　ノンアルコール飲料　プレーン | イタリア直輸入品, ノンアルコール飲料 : 食品・飲料・お酒",
+    "faviconUrl": "https://www.google.com/s2/favicons?domain=www.amazon.co.jp",
+    "imageUrl": "https://m.media-amazon.com/images/G/09/gno/sprites/nav-sprite-global-1x-reorg-privacy._CB546377955_.png"
+  },
+  "https://www.amazon.co.jp/dp/B0F8NMWS7V?tag=mjun-22": {
+    "title": "Amazon.co.jp: Kailh Deep Sea Low Profile Choc V2 サイレントスイッチ 1353 RGB MINI リニアタクタイル カスタム DIYスイッチ メカニカルキーボード ノートパソコン用 (90個、Kailh Whaleスイッチ) : パソコン・周辺機器",
+    "description": "オンライン通販のAmazon公式サイトなら、Kailh Deep Sea Low Profile Choc V2 サイレントスイッチ 1353 RGB MINI リニアタクタイル カスタム DIYスイッチ メカニカルキーボード ノートパソコン用 (90個、Kailh Whaleスイッチ)を パソコン・周辺機器ストアで、いつでもお安く。当日お急ぎ便対象商品は、当日お届け可能です。アマゾン配送商品は、通常送料無料。",
+    "faviconUrl": "https://www.google.com/s2/favicons?domain=www.amazon.co.jp",
+    "imageUrl": "https://m.media-amazon.com/images/G/09/gno/sprites/nav-sprite-global-1x-reorg-privacy._CB546377955_.png"
+  },
+  "https://www.amazon.co.jp/dp/B0FHQKJNTM?tag=mjun-22": {
+    "title": "Amazon｜【現役CA監修】圧縮袋 旅行 衣類圧縮袋 【5倍長持ちに改良】 迷わず修学旅行パック （M2/L2/XL2） | 圧しゅくるん 多数メディアに掲載 るるぶ 防臭性up｜圧縮袋 オンライン通販",
+    "description": "【現役CA監修】圧縮袋 旅行 衣類圧縮袋 【5倍長持ちに改良】 迷わず修学旅行パック （M2/L2/XL2） | 圧しゅくるん 多数メディアに掲載 るるぶ 防臭性upが圧縮袋ストアでいつでもお買い得。当日お急ぎ便対象商品は、当日お届け可能です。アマゾン配送商品は、通常配送無料（一部除く）。",
+    "faviconUrl": "https://www.google.com/s2/favicons?domain=www.amazon.co.jp",
+    "imageUrl": "https://m.media-amazon.com/images/G/09/gno/sprites/nav-sprite-global-1x-reorg-privacy._CB546377955_.png"
+  },
+  "https://www.amazon.co.jp/dp/B0FQFQDN6K?tag=mjun-22": {
+    "title": "Amazon.co.jp: Apple AirPods Pro 3 ワイヤレスイヤホン、アクティブノイズキャンセリング、ライブ翻訳、心拍センサー、補聴機能 | Bluetoothヘッドホン、空間オーディオサウンド、USB-C充電ケース、防塵性能と耐汗耐水性能、「探す」対応、Qi充電 : 楽器・音響機器",
+    "description": "Amazon.co.jp: Apple AirPods Pro 3 ワイヤレスイヤホン、アクティブノイズキャンセリング、ライブ翻訳、心拍センサー、補聴機能 | Bluetoothヘッドホン、空間オーディオサウンド、USB-C充電ケース、防塵性能と耐汗耐水性能、「探す」対応、Qi充電 : 楽器・音響機器",
+    "faviconUrl": "https://www.google.com/s2/favicons?domain=www.amazon.co.jp",
+    "imageUrl": "https://m.media-amazon.com/images/G/09/gno/sprites/nav-sprite-global-1x-reorg-privacy._CB546377955_.png"
+  },
+  "https://www.amazon.co.jp/dp/B0FTM4Y53M?tag=mjun-22": {
+    "title": "Amazon｜HARIO(ハリオ) V60 ドリッパー NEO 1~4杯用 トライタン 樹脂 スパイラルリブ ブラック 日本製 VDN-02-B｜ドリッパー オンライン通販",
+    "description": "HARIO(ハリオ) V60 ドリッパー NEO 1~4杯用 トライタン 樹脂 スパイラルリブ ブラック 日本製 VDN-02-Bがドリッパーストアでいつでもお買い得。お急ぎ便対象商品は当日お届けも可能。アマゾン配送商品は通常配送無料（一部除く）。",
+    "faviconUrl": "https://www.google.com/s2/favicons?domain=www.amazon.co.jp",
+    "imageUrl": "https://m.media-amazon.com/images/G/09/gno/sprites/nav-sprite-global-1x-reorg-privacy._CB546377955_.png"
+  },
+  "https://www.amazon.co.jp/dp/B0FTM5W9NF?tag=mjun-22": {
+    "title": "Amazon｜HARIO(ハリオ) V60 ドリッパー NEO 1~2杯用 トライタン 樹脂 スパイラルリブ ブラック 日本製 VDN-01-B｜ドリッパー オンライン通販",
+    "description": "HARIO(ハリオ) V60 ドリッパー NEO 1~2杯用 トライタン 樹脂 スパイラルリブ ブラック 日本製 VDN-01-Bがドリッパーストアでいつでもお買い得。お急ぎ便対象商品は当日お届けも可能。アマゾン配送商品は通常配送無料（一部除く）。",
+    "faviconUrl": "https://www.google.com/s2/favicons?domain=www.amazon.co.jp",
+    "imageUrl": "https://m.media-amazon.com/images/G/09/gno/sprites/nav-sprite-global-1x-reorg-privacy._CB546377955_.png"
+  },
+  "https://www.amazon.co.jp/dp/B0GR1LSZ8D?tag=mjun-22": {
+    "title": "Amazon.co.jp: Apple 2026 MacBook Air M5チップ搭載13インチノートブック 24GBメモリ 1TB SSD - ミッドナイト | AIとApple Intelligence、13.6インチLiquid Retinaディスプレイ、24GBユニファイドメモリ、1TB SSDストレージ、12MPセンターフレームカメラ、日本語キーボード、Touch ID : パソコン・周辺機器",
+    "description": "Amazon.co.jp: Apple 2026 MacBook Air M5チップ搭載13インチノートブック 24GBメモリ 1TB SSD - ミッドナイト | AIとApple Intelligence、13.6インチLiquid Retinaディスプレイ、24GBユニファイドメモリ、1TB SSDストレージ、12MPセンターフレームカメラ、日本語キーボード、Touch ID : パソコン・周辺機器",
+    "faviconUrl": "https://www.google.com/s2/favicons?domain=www.amazon.co.jp",
+    "imageUrl": "https://m.media-amazon.com/images/G/09/gno/sprites/nav-sprite-global-1x-reorg-privacy._CB546377955_.png"
+  },
+  "https://www.amazon.co.jp/dp/B0HJB27NTW?tag=mjun-22": {
+    "title": "Amazon.co.jp: Apple Watch Series 12(GPS + Cellularモデル) 46mmブラックアルミニウムケース | 46mmブラックアルミニウムケースとブラックスポーツバンド - M/L。健康 + フィットネス + 睡眠記録、心拍数、安全 : 車＆バイク",
+    "description": "Amazon.co.jp: Apple Watch Series 12(GPS + Cellularモデル) 46mmブラックアルミニウムケース | 46mmブラックアルミニウムケースとブラックスポーツバンド - M/L。健康 + フィットネス + 睡眠記録、心拍数、安全 : 車＆バイク",
+    "faviconUrl": "https://www.google.com/s2/favicons?domain=www.amazon.co.jp",
+    "imageUrl": "https://m.media-amazon.com/images/G/09/gno/sprites/nav-sprite-global-1x-reorg-privacy._CB546377955_.png"
+  },
+  "https://www.lofree.co/products/flow-lite-2-84-low-profile-mechanical-keyboard": {
+    "title": "Flow Lite 2 84 Low-profile Mechanical Keyboard",
+    "description": "Smooth, every day typing redefined. Shop the Lofree Flow Lite 2 low-profile mechanical keyboard in 84-key or 100-key layouts. Rebuilt 45g POM switches & tri-mode.",
+    "faviconUrl": "https://www.lofree.co/cdn/shop/files/lofree_logo_ae35b970-f320-4d8d-8248-815b460e53d2.png?v=1701681382&width=96",
+    "imageUrl": "https://www.lofree.co/cdn/shop/files/Flow_Lite_2_84_White_PI01.webp?v=1793168642&width=2048"
+  },
+  "https://www.mlflow.org/": {
+    "title": "MLflow - Open Source AI Platform for Agents, LLMs & Models",
+    "description": "The largest open source AI engineering platform for agents, LLMs, and ML models. Debug, evaluate, monitor, and optimize your AI applications. Built for teams of all sizes.",
+    "faviconUrl": "https://www.mlflow.org/img/mlflow-favicon.ico",
+    "imageUrl": "https://mlflow.org/img/mlflow-card.png"
+  },
+  "https://www.ntt.com/personal/services/option/mail/ocnmail/meiwaku/op25b.html": {
+    "title": "www.ntt.com",
+    "description": "",
+    "faviconUrl": "https://www.google.com/s2/favicons?domain=www.ntt.com",
+    "imageUrl": ""
+  },
+  "https://www.on.com/ja-jp/products/cloud-6-geo-wp-m-3mg1042/mens/black-black-shoes-3MG10421043": {
+    "title": "クラウド 6 ジオ ウォータープルーフ | メンズ デイリーシューズ",
+    "description": "Cloud 6 Geo Waterproofはレスポンスの良いクッショニングと高いグリップ力を備えたメンズ 防水シューズ。デイリー使いしやすく、テクニカルなルックスと優れた機能性を両立しています。送料＆返品送料無料。",
+    "faviconUrl": "https://www.on.com/favicon.ico",
+    "imageUrl": "https://images.ctfassets.net/hnk2vsx53n6l/5hx7R2K53AljeMyvN5t5Ub/309049ddf6678e77068548bba346517d/5b634406633a16a16449696b9a74316d78a99177.png?w=1200&h=630&fit=pad&bg=rgb:ffffff&q=85&fm=webp"
+  },
+  "https://zenn.dev/mjun0812/scraps/671db64dc42ffa": {
+    "title": "uvでPyTorchをインストールする方法の試行",
+    "description": "もりりんさんのスクラップ",
+    "faviconUrl": "https://static.zenn.studio/images/logo-transparent.png",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--GZMBZ6kA--/c_fit%2Cco_rgb:000000%2Cg_north_west%2Cl_text:notosansjp-medium.otf_36:%25E3%2582%2582%25E3%2582%258A%25E3%2582%258A%25E3%2582%2593%25E3%2581%25AE%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25A9%25E3%2583%2583%25E3%2583%2597%2Cw_700%2Cx_202%2Cy_103/c_fill%2Cg_north_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzY1NmNjYzA5MTAuanBlZw==%2Cr_max%2Cw_90%2Cx_84%2Cy_76/c_fit%2Cco_rgb:000000%2Cg_north_west%2Cl_text:notosansjp-medium.otf_56:uv%25E3%2581%25A7PyTorch%25E3%2582%2592%25E3%2582%25A4%25E3%2583%25B3%25E3%2582%25B9%25E3%2583%2588%25E3%2583%25BC%25E3%2583%25AB%25E3%2581%2599%25E3%2582%258B%25E6%2596%25B9%25E6%25B3%2595%25E3%2581%25AE%250A%25E8%25A9%25A6%25E8%25A1%258C%2Cw_1032%2Cx_84%2Cy_218/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  "https://zenn.dev/nakakiiro/articles/3cc5f4080a7a09": {
+    "title": "tool.poetry.sourceを使わずにPyTorchを高速にpoetry管理下におく",
+    "description": "",
+    "faviconUrl": "https://static.zenn.studio/images/logo-transparent.png",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--_gwVP8gk--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:tool.poetry.source%25E3%2582%2592%25E4%25BD%25BF%25E3%2582%258F%25E3%2581%259A%25E3%2581%25ABPyTorch%25E3%2582%2592%25E9%25AB%2598%25E9%2580%259F%25E3%2581%25ABpoetry%25E7%25AE%25A1%25E7%2590%2586%25E4%25B8%258B%25E3%2581%25AB%25E3%2581%258A%25E3%2581%258F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:nakakiiro%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUxtNXd1M1hKcDNodXJyRzV5cDNzR19jZXJtREh6YXZMeGVqN3FUSDcxTTZuQT1zOTYtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  "https://zenn.dev/pinto0309/articles/9e54ee8d15189a": {
+    "title": "RTX3070などの30xx系GPU かつ CUDA11.3 インストール済みのホストPC上でTensorFlow v1.15.5を動かす",
+    "description": "",
+    "faviconUrl": "https://static.zenn.studio/images/logo-transparent.png",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--FYhmRe8E--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:RTX3070%25E3%2581%25AA%25E3%2581%25A9%25E3%2581%25AE30xx%25E7%25B3%25BBGPU%2520%25E3%2581%258B%25E3%2581%25A4%2520CUDA11.3%2520%25E3%2582%25A4%25E3%2583%25B3%25E3%2582%25B9%25E3%2583%2588%25E3%2583%25BC%25E3%2583%25AB%25E6%25B8%2588%25E3%2581%25BF%25E3%2581%25AE%25E3%2583%259B%25E3%2582%25B9%25E3%2583%2588PC%25E4%25B8%258A%25E3%2581%25A7TensorFlow...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:PINTO%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2czMW9DdWpQQmY4YmFpTXFmY0M4bG5jamUxVnZBWUdTeEVZMnN6VXc9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  "https://zenn.dev/ryo_kawamata/articles/python-concurrent-thread": {
+    "title": "Pythonの並行処理を理解したい [マルチスレッド編]",
+    "description": "",
+    "faviconUrl": "https://static.zenn.studio/images/logo-transparent.png",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--vhY8AT-W--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Python%25E3%2581%25AE%25E4%25B8%25A6%25E8%25A1%258C%25E5%2587%25A6%25E7%2590%2586%25E3%2582%2592%25E7%2590%2586%25E8%25A7%25A3%25E3%2581%2597%25E3%2581%259F%25E3%2581%2584%2520%255B%25E3%2583%259E%25E3%2583%25AB%25E3%2583%2581%25E3%2582%25B9%25E3%2583%25AC%25E3%2583%2583%25E3%2583%2589%25E7%25B7%25A8%255D%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:ryo_kawamata%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzU2N2NiMTI0ZWYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  "https://zenn.dev/turing_motors/articles/594fbef42a36ee": {
+    "title": "[v0.3.1] uvだけでPythonプロジェクトを管理する",
+    "description": "",
+    "faviconUrl": "https://static.zenn.studio/images/logo-transparent.png",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--tNX4lYG_--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%255Bv0.3.1%255D%2520uv%25E3%2581%25A0%25E3%2581%2591%25E3%2581%25A7Python%25E3%2583%2597%25E3%2583%25AD%25E3%2582%25B8%25E3%2582%25A7%25E3%2582%25AF%25E3%2583%2588%25E3%2582%2592%25E7%25AE%25A1%25E7%2590%2586%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:colum2131%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2VhNmQ4MDk1OGQuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Tech%2520Blog%2520-%2520Turing%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2RhZDZiMjhmMmEuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  "https://zenn.dev/voluntas/scraps/07ab8f2e17c44f": {
+    "title": "zenn.dev",
+    "description": "",
+    "faviconUrl": "https://www.google.com/s2/favicons?domain=zenn.dev",
+    "imageUrl": ""
+  },
+  "https://zenn.dev/yareyare/articles/d67aa75b37537c": {
+    "title": "Anthropicで利用されているモダンなPython開発のベストプラクティス",
+    "description": "",
+    "faviconUrl": "https://static.zenn.studio/images/logo-transparent.png",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--aTXjp4Rj--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Anthropic%25E3%2581%25A7%25E5%2588%25A9%25E7%2594%25A8%25E3%2581%2595%25E3%2582%258C%25E3%2581%25A6%25E3%2581%2584%25E3%2582%258B%25E3%2583%25A2%25E3%2583%2580%25E3%2583%25B3%25E3%2581%25AAPython%25E9%2596%258B%25E7%2599%25BA%25E3%2581%25AE%25E3%2583%2599%25E3%2582%25B9%25E3%2583%2588%25E3%2583%2597%25E3%2583%25A9%25E3%2582%25AF%25E3%2583%2586%25E3%2582%25A3%25E3%2582%25B9%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E7%2594%25B0%25E4%25B8%25AD%25E5%25A4%25AA%25E9%2583%258E%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSjZWcVBoWEgwaXVsS05VYlRVOElzXzVQbGVvWV9DVk5VZVZnbjhDRWkwPXM5Ni1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  }
+}

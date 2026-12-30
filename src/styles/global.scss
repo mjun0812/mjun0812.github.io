@@ -189,6 +189,16 @@ a {
   }
 }
 
+// YouTubeの埋め込み
+.youtube-embed {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin-bottom: 1.5rem;
+  border: 0;
+  border-radius: 0.8rem;
+}
+
 // Remark Link Card
 // リンクカードのスタイル
 .remark-link-card-plus__ {
